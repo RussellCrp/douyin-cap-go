@@ -1,0 +1,17 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+This project bundles `webmssdk.js` from `douyin-danma-listener`,
+which is licensed under GPL-3.0. Because a combined work is
+distributed here, this project as a whole is distributed under
+GPL-3.0-or-later.
+
+本项目内置的签名 SDK（webmssdk.js）来自 GPL-3.0 的
+douyin-danma-listener 项目，因此本项目整体以 GPL-3.0-or-later 发布。
+
+You should have received a copy of the GNU General Public License
+along with this program. If not, see <https://www.gnu.org/licenses/>.
